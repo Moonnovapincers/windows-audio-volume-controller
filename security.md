@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/SeIe1lg8tHP8TC9bF">
+<a href="https://share.google/xV9DTVcdz4uyWjKz6">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD-7209B7?style=for-the-badge&logo=download&logoColor=white&labelColor=560A8A" alt="Download" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/SeIe1lg8tHP8TC9bF">
+<a href="https://share.google/xV9DTVcdz4uyWjKz6">
   <img src="https://img.shields.io/badge/🚀_QUICK_START-3A0CA3?style=for-the-badge&logo=rocket&logoColor=white&labelColor=2A0780" alt="Quick Start" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/SeIe1lg8tHP8TC9bF">
+<a href="https://share.google/xV9DTVcdz4uyWjKz6">
   <img src="https://img.shields.io/badge/📚_DOCS-4361EE?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=2F4BC4" alt="Docs" height="45"/>
 </a>
 
@@ -150,13 +150,13 @@ Found a bug? Want a new hotkey or profile type?
 
 <div align="center">
 
-<a href="https://share.google/SeIe1lg8tHP8TC9bF">
+<a href="https://share.google/xV9DTVcdz4uyWjKz6">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/SeIe1lg8tHP8TC9bF">
+<a href="https://share.google/xV9DTVcdz4uyWjKz6">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-7209B7?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/SeIe1lg8tHP8TC9bF">
+<a href="https://share.google/xV9DTVcdz4uyWjKz6">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-4CC9F0?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
